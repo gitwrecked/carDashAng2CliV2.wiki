@@ -3,7 +3,8 @@
 `npm: 3.10.8`
 
 #### Steps  
-1. Prerequisites global installs: **git, mongo, node, karma protractor, angular-cli, typescript**  
+1. Prerequisites global installs: **git, mongo, node, karma protractor, angular-cli, typescript** 
+1. Preferred Editor: [Sublime 3](https://www.sublimetext.com/3)
 1. `npm install -g nodemon karma protractor angular-cli typescript`
 1. Clone or download using git: `git clone https://github.com/gitwrecked/carDashAng2CliV2.git`
 1. Install node dependencies using node package manager: `npm install`
