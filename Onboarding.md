@@ -5,11 +5,12 @@
 #### Steps  
 1. Prerequisites global installs: **git, mongo, node, karma protractor, angular-cli, typescript**  
 1. `npm install -g nodemon karma protractor angular-cli typescript`
-1. Clone or download: `https://github.com/gitwrecked/carDashAng2CliV2.git`
+1. Clone or download using git: `git clone https://github.com/gitwrecked/carDashAng2CliV2.git`
 1. Install node dependencies using node package manager: `npm install`
 1. Open two terminals
 1. On terminal 1, run `node server/server`
 1. On terminal 2, run `ng build --watch`
+1. To run unit tests, execute `ng test` on a separate terminal
 1. View in browser at http://localhost:3001
 
 #### Troubleshooting
