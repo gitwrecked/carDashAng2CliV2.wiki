@@ -2,6 +2,7 @@
 Trello  
 PR review workflow heroku  
 API robustness  
+Swagger
 Tests, unit e2e  
 Webhooks  
 Gulp tasks  
