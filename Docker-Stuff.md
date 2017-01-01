@@ -5,10 +5,16 @@ touch Dockerfile
 
 docker build -t cardash-server:dev .  
 docker build -t cardash-client:dev .  
+
 docker run -d --name cardash-client -p 4200:4200 cardash-client:dev  
 docker run -d --name cardash-server -p 3001:3001 cardash-server:dev  
+
 docker stop cardash-client  
 docker stop cardash-server  
+
+docker run cardash-client  
+docker run cardash-server  
+
 docker logs cardash-client  
 docker logs cardash-server  
 
