@@ -1,9 +1,18 @@
 https://scotch.io/tutorials/create-a-mean-app-with-angular-2-and-docker-compose
 
 touch .dockerignore
-touch Dockerfile
+touch Dockerfile  
 
-docker build -t cardashang2cliv2:dev .
-docker run -d --name cardashang2cliv2 -p 3001:3001 cardashang2cliv2:dev
-docker run -d --name cardashang2cliv2-container -p 3001:3001 cardashang2cliv2:dev
-docker stop cardashang2cliv2-container
+docker build -t cardash-server:dev .  
+docker build -t cardash-client:dev .  
+docker run -d --name cardash-client -p 4200:4200 cardash-client:dev  
+docker run -d --name cardash-server -p 3001:3001 cardash-server:dev  
+docker stop cardash-client  
+docker stop cardash-server  
+docker logs cardash-client  
+docker logs cardash-server  
+
+boot2docker up  
+export DOCKER_TLS_VERIFY=1  
+export DOCKER_HOST=tcp://192.168.59.103:2376  
+export DOCKER_CERT_PATH=/Users/avarghese/.boot2docker/certs/boot2docker-vm
