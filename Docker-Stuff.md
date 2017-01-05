@@ -1,4 +1,5 @@
-https://scotch.io/tutorials/create-a-mean-app-with-angular-2-and-docker-compose
+https://scotch.io/tutorials/create-a-mean-app-with-angular-2-and-docker-compose  
+http://paislee.io/the-ultimate-nodejs-development-setup-with-docker/
 
 touch .dockerignore
 touch Dockerfile  
