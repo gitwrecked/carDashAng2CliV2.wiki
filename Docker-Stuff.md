@@ -32,7 +32,8 @@ docker rmi $(docker images --filter "dangling=false" -q --no-trunc)
 docker build -t gitwrecked/cardashang2cliv2_express:latest server/  
 docker build -t gitwrecked/cardashang2cliv2_express:latest client/  
 
-CLIENT 
+CLIENT  
+
 FROM node:6
 
 MAINTAINER GitWrecked
@@ -52,7 +53,8 @@ EXPOSE 4200
 ENTRYPOINT ["npm", "start"]
 
 
-SERVER
+SERVER  
+
 FROM node:6
 
 MAINTAINER GitWrecked
