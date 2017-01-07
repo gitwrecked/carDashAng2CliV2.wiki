@@ -33,13 +33,6 @@ docker build -t gitwrecked/cardashang2cliv2_express:latest server/
 docker build -t gitwrecked/cardashang2cliv2_express:latest client/  
 
 CLIENT 
-
-# Build: 
-# docker build -f client.dockerfile -t gitwrecked/cardashang2cliv2_client:latest .
-
-# Run:
-# docker run -d -p 4200:4200 --name gitwrecked/cardashang2cliv2_client gitwrecked/cardashang2cliv2_client:latest
-
 FROM node:6
 
 MAINTAINER GitWrecked
@@ -60,13 +53,6 @@ ENTRYPOINT ["npm", "start"]
 
 
 SERVER
-
-# Build: 
-# docker build -f server.dockerfile -t gitwrecked/cardashang2cliv2_server:latest .
-
-# Run:
-# docker run -d -p 4200:4200 --name gitwrecked/cardashang2cliv2_server gitwrecked/cardashang2cliv2_server:latest
-
 FROM node:6
 
 MAINTAINER GitWrecked
