@@ -81,7 +81,11 @@ ENTRYPOINT ["pm2-docker", "server.js"]
 
 
 Port Forwarding  
+https://jlordiales.me/2015/04/02/boot2docker-port-forward/  
 VBoxManage controlvm "boot2docker-vm" natpf1 "tcp-port3001,tcp,,3001,,3001";  
 VBoxManage controlvm "boot2docker-vm" natpf1 "tcp-port4200,tcp,,4200,,4200";  
+VBoxManage controlvm boot2docker-vm natpf1 "cardash-server,tcp,127.0.0.1,3001,,3001"  
+VBoxManage controlvm boot2docker-vm natpf1 "cardash-client,tcp,127.0.0.1,4200,,4200"  
+VBoxManage controlvm boot2docker-vm natpf1 delete "nginx"  
 
 
