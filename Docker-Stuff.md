@@ -78,3 +78,10 @@ COPY . /carDash/server
 EXPOSE $PORT 
 
 ENTRYPOINT ["pm2-docker", "server.js"]
+
+
+Port Forwarding  
+VBoxManage controlvm "boot2docker-vm" natpf1 "tcp-port3001,tcp,,3001,,3001";  
+VBoxManage controlvm "boot2docker-vm" natpf1 "tcp-port4200,tcp,,4200,,4200";  
+
+
